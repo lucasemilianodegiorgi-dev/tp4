@@ -1,8 +1,9 @@
 # TP04 — Redes y YAML
-Este trabajo contiene la configuración de una app y herramientas de diagnóstico.
+## Entregables
+- YAML multi-entorno: `config/app-config.yml` [cite: 315]
+- Script de diagnóstico: `scripts/diagnostico-red.sh` [cite: 323]
 
-## Comandos de red usados:
-- **ip addr**: Muestra las interfaces de red[cite: 181].
-- **ping**: Prueba la conectividad básica[cite: 162].
-- **ss -tlnp**: Muestra los puertos abiertos en el servidor[cite: 178].
-- **dig**: Verifica que el DNS funcione[cite: 171].
+## Comandos clave
+- `ip addr show`: Interfaces activas [cite: 325]
+- `ping`: Conectividad a hosts [cite: 325]
+- `ss -tlnp`: Puertos locales [cite: 325]
