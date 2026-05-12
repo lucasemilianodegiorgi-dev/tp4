@@ -1,0 +1,33 @@
+app:
+  name: devops-portfolio-app
+  version: "1.0.0"
+  description: "App de práctica del Operaciones1"
+environments:
+  development:
+    debug: true
+    log_level: DEBUG
+    replicas: 1
+    server:
+      host: localhost
+      port: 8080
+  staging:
+    debug: false
+    log_level: INFO
+    replicas: 2
+    server:
+      host: staging.internal
+      port: 8080
+  production:
+    debug: false
+    log_level: WARNING
+    replicas: 3
+    server:
+      host: 0.0.0.0
+      port: 8080
+scripts:
+  - name: sistema
+    path: scripts/sistema.sh
+    schedule: "0 2 * * *"
+  - name: verificar-permisos
+    path: scripts/verificar-permisos.sh
+    schedule: "0 * * * *"
